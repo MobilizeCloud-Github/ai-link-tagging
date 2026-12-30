@@ -1,0 +1,19 @@
+name: Comment on the draft
+description: Say what's wrong, missing or unclear, or what would stop you using it.
+body:
+  - type: textarea
+    id: comment
+    attributes:
+      label: Your comment
+      description: If it's about one rule, quote it or name the section. Issues are public, so leave out private details.
+    validations:
+      required: true
+  - type: dropdown
+    id: role
+    attributes:
+      label: Which fits you best?
+      options:
+        - I work on an AI assistant
+        - I work in analytics or marketing
+        - I run or build websites
+        - Something else

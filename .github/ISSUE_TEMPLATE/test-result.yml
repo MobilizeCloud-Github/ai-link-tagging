@@ -1,0 +1,30 @@
+name: Share a test result
+description: Tell us what an AI assistant put on its links.
+body:
+  - type: input
+    id: assistant
+    attributes:
+      label: Assistant
+      description: Include the app and account type, such as "phone app, free account".
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: Date of the test
+    validations:
+      required: true
+  - type: textarea
+    id: method
+    attributes:
+      label: What you did
+      description: What you asked, and whether the site published a tagging line.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What the link looked like
+      description: Paste the link, and the referrer if you could see it. Issues are public, so leave out private details.
+    validations:
+      required: true
