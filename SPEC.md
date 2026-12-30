@@ -40,10 +40,10 @@ AI-Link-Tagging: none
 
 1. Replaces `{assistant}` with its own public domain, such as `chatgpt.com`, `claude.ai` or `perplexity.ai`.
 2. Adds the tag in software when it builds the link. It doesn't leave that to the language model.
-3. Keeps any tags already on the address and never overwrites them.
+3. Keeps any tags already on the address and never overwrites them. ChatGPT does the opposite today: in [a December 2026 test of links pasted into it](https://aiseolabnotes.com/notes/chatgpt-overwrites-your-utm-source/), it replaced an existing `utm_source` 10 times out of 10, though it kept the medium and campaign.
 4. Uses `utm_source={assistant}&utm_medium=ai-assistant` when a site says nothing.
 5. Adds nothing when a site publishes `none`.
-6. Keeps sending the referrer too, so one fault can't hide every visit.
+6. Keeps sending the referrer too, so one fault can't hide every visit. The referrer isn't part of the address, so unlike a tag, it doesn't travel with a copied link.
 
 ## Examples
 
@@ -60,7 +60,8 @@ These use `claude.ai` as the assistant's domain.
 - The tag names the assistant only. It never carries the question someone asked, their account, or anything else about them.
 - Only UTM tags and `ai_ref` are allowed, and `{assistant}` is the only blank. A site can't use the line to pass an assistant other instructions.
 - It covers links to the site that published it, and no others.
-- A tag is a label, not proof. Anyone can type one, so don't pay commissions on it alone.
+- A tag is a label, not proof. Anyone can type one, and it stays on a link that someone copies and shares. In [Keisuke Watanabe's tests](https://arxiv.org/abs/2612.28568), ChatGPT also tagged every address pasted into it, even for pages that don't exist. So a tag alone can't show that the assistant recommended your page or that the click happened there. Don't pay commissions on it alone.
+- A tag together with the assistant's referrer is better evidence of a click in the assistant. A missing referrer doesn't rule one out, though: in the same tests, all 20 clicks in ChatGPT's web app arrived with the tag and no referrer.
 
 ## Using it with ATAC
 

@@ -25,6 +25,6 @@ This fits the draft's main rule: tags work when the assistant's software adds th
 
 ## Limits
 
-It's a small test: one try per page, and only the no-request page for Gemini and Perplexity, because neither could open it. Claude Code is Anthropic's coding tool, and we ran it inside our own project, so the Claude app may behave differently. We haven't tested the Claude app or <img src="img/microsoft.svg" alt="" width="16" height="16"> Copilot.
+It's a small test: one try per page, and only the no-request page for Gemini and Perplexity, because neither could open it. ChatGPT's business links carried no tag in [Andre Alpar's test](https://www.searchenginejournal.com/the-tracking-gaps-and-pitfalls-of-geo-ga4-missed-18-of-24-clicks-from-ai-assistants/599199/) in October and November 2026, but did in ours. We don't know whether the date or the account made the difference. Claude Code is Anthropic's coding tool, and we ran it inside our own project, so the Claude app may behave differently. We haven't tested the Claude app or <img src="img/microsoft.svg" alt="" width="16" height="16"> Copilot.
 
 Ran a test of your own? [Share the result](../../issues/new/choose).
