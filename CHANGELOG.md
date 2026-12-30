@@ -1,5 +1,9 @@
 # Changelog
 
+## New open question (December 30, 2026)
+
+No rules changed. Asks whether a tag should say if the assistant cited the link or a person pasted it in.
+
 ## Clarifications to 0.1 (December 30, 2026)
 
 No rules changed.

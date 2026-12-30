@@ -84,6 +84,7 @@ Version 0.1 doesn't settle these. [Comments are welcome](CONTRIBUTING.md) on any
 5. **Signed or fixed addresses.** Some links break when anything is added to them. Is `none` enough, or does the draft need another rule?
 6. **Products from one company.** Should an assistant's web, desktop, phone and coding tools share one name, or be told apart?
 7. **The default.** Should an assistant tag links to sites that have said nothing?
+8. **Cited or pasted in.** Should the tag say whether the assistant offered the link itself or the person pasted it in? A fixed value such as `utm_content=citation` could do it. It uses a UTM tag, and it describes the link, not the person or their question. But today the tag names the assistant only, so that rule would have to change, and AI companies would need to agree on what counts as a citation. A copied link would still carry the value.
 
 ## Versions
 
