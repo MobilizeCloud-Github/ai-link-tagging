@@ -1,3 +1,8 @@
+<picture>
+  <source media="(max-width: 600px)" srcset="img/banner-phone.png">
+  <img src="img/banner.png" alt="AI Link Tagging, a draft standard. AI sent you a visitor. Your analytics said Direct. A click from Claude today arrives as example.com/pricing and is filed as Direct. If Claude followed the draft, the link would carry utm_source=claude.ai and utm_medium=ai-assistant, and be filed as AI Assistant." width="100%">
+</picture>
+
 # AI Link Tagging
 
 **A draft standard for labeling the links people click in AI assistants, so websites can see which visits AI sent them.**
@@ -15,6 +20,11 @@ Someone asks an AI assistant a question, sees your site in the answer and clicks
 
 In a small test by Andre Alpar in October and November 2026, [Google Analytics filed clicks from 18 of 24 AI setups as Direct](https://www.searchenginejournal.com/the-tracking-gaps-and-pitfalls-of-geo-ga4-missed-18-of-24-clicks-from-ai-assistants/599199/).
 
+<picture>
+  <source media="(max-width: 600px)" srcset="img/direct-visits-phone.png">
+  <img src="img/direct-visits.png" alt="Table of 24 AI setups and how Google Analytics filed a click from each. Personal ChatGPT was filed as AI in all four places tested, and Gemini in Chrome and Firefox. The other 18, including business ChatGPT, Codex, Claude and personal Copilot, were filed as Direct." width="100%">
+</picture>
+
 Each AI company picks its own label, or none, and can change it overnight. There isn't one agreed way to do it.
 
 ## The idea
@@ -23,6 +33,11 @@ The draft splits the job in two:
 
 1. **Your site says which tag it wants**, in one line.
 2. **The AI assistant's own software adds it** when it builds the link. The language model isn't asked to remember.
+
+<picture>
+  <source media="(max-width: 600px)" srcset="img/how-it-works-phone.png">
+  <img src="img/how-it-works.png" alt="Three steps. 1: your site says which tag it wants. 2: the assistant’s software adds it to the link. 3: your analytics can see the visit came from AI instead of filing it as Direct." width="100%">
+</picture>
 
 The line uses UTM tags, which analytics tools already read:
 
@@ -52,4 +67,4 @@ The closest effort we know of is the [AI Traffic Attribution Convention](https:/
 
 Written by [Rob Carroll](https://llmsledger.com/about#rob-carroll) and published by [LLMs Ledger](https://llmsledger.com). Free to use, share and adapt with credit, under [CC BY 4.0](LICENSE).
 
-The company logos in `img/` belong to their owners and aren't covered by that license. They show which tool is meant, and don't mean that any company supports this draft.
+The company logos in `img/`, including those inside the pictures, belong to their owners and aren't covered by that license. They show which tool is meant, and don't mean that any company supports this draft.
