@@ -4,6 +4,8 @@
 
 No rules changed. Asks whether a tag should say if the assistant cited the link or a person pasted it in.
 
+Thanks to Vanja Petreski for the idea, which came from the article [Claude Cites My Blog. My Analytics Call It Direct.](https://vanja.io/claude-referral-traffic/) This credit is for the idea only. It isn't an endorsement of the draft.
+
 ## Clarifications to 0.1 (December 30, 2026)
 
 No rules changed.
